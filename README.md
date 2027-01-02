@@ -23,7 +23,7 @@ Then open http://localhost:8000.
 GitHub Pages publishes from `main` / (root). No build step, server, account registration, payment collection, analytics or backend is required.
 
 ## Project status
-The initiative, first-team pilot, costs and sponsorship milestones are proposals. Funding and a host organization have not been secured. Enrollment is not open, and the site does not accept financial transfers. Contact the founder via the professional LinkedIn links on the site.
+The initiative is in development. The adopted general strategy targets a 90-day foundation and discovery phase, a proposed 4–6-week validation lab, and incubation of one viable youth-owned venture subject to readiness. Planning targets are not confirmed launch dates. Funding and a host have not been secured; the budget, stipends and implementation arrangements remain subject to assessment and agreement. Enrollment is not open, and the site does not accept financial transfers. Contact the founder via the professional LinkedIn links on the site.
 
 ## العربية
-موقع تعريفي ثنائي اللغة لمبادرة قيد التأسيس في خانيونس. يشرح مقترح الفريق الأول ومراحل العمل والرعاية والشراكات. لا يجمع بيانات شخصية أو تحويلات مالية.
+موقع تعريفي ثنائي اللغة لمبادرة قيد التأسيس في خانيونس. يشرح التوجه المرحلي: 90 يومًا مستهدفة للتأسيس، مختبر تحقق 4–6 أسابيع مقترحة، ثم احتضان فريق واحد مشروط بالجاهزية. التمويل والاستضافة غير مؤمّنين، والتسجيل غير مفتوح. لا يجمع بيانات شخصية أو تحويلات مالية.
